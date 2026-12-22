@@ -7,7 +7,7 @@
     "percy",
     "visual testing"
   ],
-  "repository": "https://github.com/percy/ember-percy",
+  "repository": "https://github.com/percy/percy-ember",
   "license": "MIT",
   "author": "Perceptual Inc.",
   "types": "types/index.d.ts",
