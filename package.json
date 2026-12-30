@@ -1,6 +1,6 @@
 {
   "name": "@percy/ember",
-  "version": "5.0.3-beta.0",
+  "version": "5.0.3-beta.1",
   "description": "Ember client library for visual testing with Percy",
   "keywords": [
     "ember-addon",
@@ -17,9 +17,6 @@
   },
   "engines": {
     "node": ">= 16"
-  },
-  "publishConfig": {
-    "tag": "latest"
   },
   "scripts": {
     "build": "ember build --environment=production",
